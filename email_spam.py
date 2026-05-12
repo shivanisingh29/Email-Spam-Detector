@@ -52,7 +52,7 @@ print("Accuracy:",accuracy_score(y_test,y_pred))
 print(classification_report(y_test,y_pred))
 
 # App UI
-st.title("Spam Detector")
+st.title("Email Spam Detector")
 st.write("write any message - I'll find spam or not spam")
 
 # User message input
